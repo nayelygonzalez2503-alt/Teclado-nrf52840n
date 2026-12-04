@@ -4,7 +4,7 @@
 
 / {
     keymaps {
-        compatible = "zmk,keymap";
+     compatible = "zmk,keymap";
 
         default_layer {
             // Capa 0: Base
@@ -20,16 +20,15 @@
         };
 
         numbers_layer {
-            // Capa 1: Números (Activada con la tecla 'MAYUSCULA' / mo 1)
+            // Capa 1: Números, Símbolos y Controles Bluetooth (Activada con &mo 1)
             bindings = <
-                &trans       &trans
+                &bt BT_CLR   &bt BT_NXT
                 &kp N1       &kp N2       &kp N3       &kp N4       &kp N5       &kp N6       &kp N7       &kp N8       &kp N9       &kp N0
-                &trans       &trans       &trans       &trans       &trans       &trans       &trans       &trans       &trans       &kp DEL
-                &trans       &trans       &trans       &trans       &trans       &trans       &trans       &trans                    &trans
-                &trans       &trans                    &trans                    &trans                                 &trans       &trans
+                &kp EXCL     &kp AT       &kp HASH     &kp DLLR     &kp PRCNT    &kp CARET    &kp AMPS     &kp STAR     &kp LPAR     &kp RPAR
+                &trans       &kp MINUS    &kp EQUAL    &kp PLUS     &kp LBKT     &kp RBKT     &kp LBRC     &kp RBRC                  &kp DEL
+                &kp COMMA    &kp DOT                   &kp SEMI                  &kp COLON                              &kp SLASH    &kp F12
             >;
 
             sensor-bindings = <&inc_dec_kp C_VOL_DN C_VOL_UP>;
         };
-    };
 };
